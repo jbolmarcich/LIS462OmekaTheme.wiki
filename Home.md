@@ -47,3 +47,5 @@
 * seasons	
 * thanksroy	2.3.2
 * theme-thanksroy-NTtest	2.3.2 (current)
+
+See GitBook LIS462Omeka for all details
